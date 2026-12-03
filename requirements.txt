@@ -1,8 +1,8 @@
-yfinance
-pandas
-numpy
-scikit-learn
-matplotlib
-keras
-tensorflow
-streamlit
+streamlit>=1.39
+yfinance>=0.2.40
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+scikit-learn>=1.4
+statsmodels>=0.14
+tensorflow>=2.16
